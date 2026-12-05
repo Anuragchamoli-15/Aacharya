@@ -5,6 +5,7 @@ import swastik from "../../assets/swastik.png";
 import saturn from "../../assets/saturn.png";
 import Rashi from "../../assets/12-Rashi.png";
 import starsing from "../../assets/starsing.png";
+import mandal from "../../assets/mandal.png";
 import { Link } from "react-router-dom";
 
 function Herosection() {
@@ -44,6 +45,10 @@ function Herosection() {
         </div>
         <div className={`${style.starsing} ${mobileStyle.starsing}`}>
           <img src={starsing} alt="" />
+        </div>
+
+        <div className="absolute top-[18em] right-[28em] w-[300px] opacity-[0.08] pointer-events-none">
+          <img src={mandal} alt="" className="w-full h-full object-contain" />
         </div>
 
         <div className="flex justify-center items-center gap-5 mt-8 absolute top-[33em]">

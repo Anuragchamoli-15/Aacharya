@@ -248,17 +248,17 @@
 
 /* RASHI  */
 .rashi{
-  height: 400px;
-  width: 400px;
+  height: 500px;
+  width: 500px;
   
   left: -13em;
-  top: 10.8em;
+  top: 8em;
   
   
   animation: rotateRashi 150s linear infinite;
 }
 .rashi img{
-  opacity: 0.3;
+  opacity: 0.12;
   width: 100%;
   object-fit: cover;
 }
