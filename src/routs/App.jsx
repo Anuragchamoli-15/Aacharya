@@ -1,5 +1,5 @@
 import "./App.css";
-import HeaderBar from "../components/navbar/Header";
+import HeaderBar from "../components/Header&Footer/Header";
 import { Outlet } from "react-router-dom";
 import Footer from "../components/footer/Footer";
 

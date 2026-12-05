@@ -5,6 +5,7 @@ import swastik from "../../assets/swastik.png";
 import saturn from "../../assets/saturn.png";
 import Rashi from "../../assets/12-Rashi.png";
 import starsing from "../../assets/starsing.png";
+import { Link } from "react-router-dom";
 
 function Herosection() {
   return (
@@ -18,7 +19,6 @@ function Herosection() {
           <h1>Acharya</h1>
           <p>|| श्रद्धा से संस्कार ||</p>
         </div>
-
         <div
           className={`${style.rotateBackground} ${mobileStyle.rotateBackground}`}
         >
@@ -28,41 +28,44 @@ function Herosection() {
           <img src={swastik} alt="" />
           <img src={swastik} alt="" />
         </div>
-
-        <p className={`${style.tagLine} ${mobileStyle.tagLine}`}>
-          - वैदिक परंपराओं एवं सनातन संस्कारों के साथ आपके आधुनिक कार्यों में
-          आध्यात्मिक मार्गदर्शन -
+        <h2 className={`${style.tagLine} ${mobileStyle.tagLine}`}>
+          वैदिक ज्ञान एवं सनातन संस्कृति का दिव्य संगम
+        </h2>
+        <p className="text-[#f5e6c8] absolute top-[27em] ">
+          "वैदिक पूजन एवं ज्योतिष का संगम"
         </p>
-
-        <p
-          className={`${style.tagLine} ${style.subTag} ${mobileStyle.tagLine} ${mobileStyle.subTag}`}
-        >
-          वैदिक पूजन एवं ज्योतिष का संगम
-        </p>
-
-        <div className={`${style.sevaye} ${mobileStyle.sevaye}`}>
-          <p>-- हमारी सेवाएँ --</p>
-
-          <div className={mobileStyle.workBox}>
-            <span>[ वैदिक पद्धति कर्मकांड ]</span>
-            <span>[ ज्योतिषी ]</span>
-            <span>[ धार्मिक मार्गदर्शन ]</span>
-            <span>[ सभी पुराणों की कथाएँ ]</span>
-          </div>
-        </div>
-
         <div className={`${style.saturnBg} ${mobileStyle.saturnBg}`}>
           <img src={saturn} alt="" />
         </div>
-
         <div
           className={`${style.saturnBg} ${style.rashi} ${mobileStyle.saturnBg} ${mobileStyle.rashi}`}
         >
           <img src={Rashi} alt="" />
         </div>
-
         <div className={`${style.starsing} ${mobileStyle.starsing}`}>
           <img src={starsing} alt="" />
+        </div>
+
+        <div className="flex justify-center items-center gap-5 mt-8 absolute top-[33em]">
+          <Link
+            to="/services"
+            className="!px-8 !py-3 rounded-full bg-[#d4af37] !text-[#171717] 
+    font-semibold text-lg border-2 border-[#d4af37]
+    hover:bg-transparent hover:text-[#d4af37]
+    transition-all duration-300 shadow-lg hover:-translate-y-1 !no-underline"
+          >
+            हमारी सेवाएँ देखें
+          </Link>
+
+          <Link
+            to="/contact"
+            className="!px-8 !py-3 rounded-full bg-transparent !text-[#f5e6c8]
+    font-semibold text-lg border-2 border-[#d4af37]
+    hover:!bg-[#d4af37] hover:!text-[#171717]
+    transition-all duration-300 hover:-translate-y-1 !no-underline"
+          >
+            संपर्क करें
+          </Link>
         </div>
       </div>
     </>

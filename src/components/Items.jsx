@@ -1,6 +1,6 @@
 import Herosection from "../components/herosection/Herosection";
 import Data from "./PanditInfo/PanditData";
-import ServiceData from "./Sevaye/serviceData";
+import ServiceData from "./Sevaye/Data";
 import Quets from "./quets/quets";
 
 function Items() {
@@ -8,8 +8,8 @@ function Items() {
     <>
       <Herosection></Herosection>
       <Data></Data>
-      <Quets></Quets>
       <ServiceData></ServiceData>
+      <Quets></Quets>
     </>
   );
 }
